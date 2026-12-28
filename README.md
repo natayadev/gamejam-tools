@@ -70,7 +70,7 @@
 
 
 ### ✍️ Narrativa
-- 
+- [Creá y probá diálogos con finales alternativos sin programar: Quarry](<https://thestoryshack.com/es/writer/interactive-story-maker/>)
 -
 
 ## Game Jams 
